@@ -188,3 +188,12 @@ for f in contents/core/*/scripts/figures.py; do python3 "$f"; done
 - **callout 编号**：HTML 按章编号（「原则 10.1」），PDF 全书连续（「原则 13」）。
   图表编号两边一致（「图 10.3」）。自定义 callout 类型在 LaTeX 下未走章节分级。
 - **强调文本**：中文无真斜体，PDF 版把 `\emph` 映射为无衬线体以作区分。
+
+## 开源许可
+
+- **书稿内容**（`contents/` 下的正文、插图、参考文献与附录）：采用
+  [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)。
+  转载、改编请署名，且不得用于商业用途，改编作品需以相同方式共享。
+- **构建代码**（`tools/`、`filters/`、`tex/`、`_quarto.yml`、`.github/`、`.gitlab-ci.yml` 等）：采用 MIT 许可证，全文见 [LICENSE](LICENSE)。
+
+引用格式：许奎，《分子与算法：AI 药物研发全景（2026）》，GitHub 仓库 zsjtiger/Molecules-and-Algorithms。
